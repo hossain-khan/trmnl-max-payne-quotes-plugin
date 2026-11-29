@@ -1,12 +1,6 @@
 {
   "quotes": [
     {
-      "text": "So much for a lazy Sunday afternoon.",
-      "character": "Max Payne",
-      "game": "Max Payne 3",
-      "selected_on": "2026-10-29T02:12:57.054722Z"
-    },
-    {
       "text": "I lied to myself that it was over. I was still alive, my loved ones were still dead. It wasn't over.",
       "character": "Max Payne",
       "game": "Max Payne 2",
@@ -185,6 +179,12 @@
       "character": "Max Payne",
       "game": "Max Payne 2",
       "selected_on": "2026-11-28T02:10:51.341461Z"
+    },
+    {
+      "text": "When had I ever needed to invite trouble in? It always found me, no matter where I hid.",
+      "character": "Max Payne",
+      "game": "Max Payne 3",
+      "selected_on": "2026-11-29T02:11:22.368006Z"
     }
   ]
 }
