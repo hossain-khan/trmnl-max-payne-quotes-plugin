@@ -1,12 +1,6 @@
 {
   "quotes": [
     {
-      "text": "Like so many times before, I'd found myself alone, locked on a path of destruction. It was at my worst when I was at my best.",
-      "character": "Max Payne",
-      "game": "Max Payne 3",
-      "selected_on": "2026-11-01T02:11:24.098929Z"
-    },
-    {
       "text": "Life knows two miseries; getting what you don't want and not getting what you want.",
       "character": "Max Payne",
       "game": "Max Payne 2",
@@ -179,6 +173,12 @@
       "character": "Max Payne",
       "game": "Max Payne 2",
       "selected_on": "2026-11-30T02:12:14.424181Z"
+    },
+    {
+      "text": "What are you so afraid of? What do you want from me?",
+      "character": "Mona Sax",
+      "game": "Max Payne 2",
+      "selected_on": "2026-12-01T02:14:49.436308Z"
     }
   ]
 }
