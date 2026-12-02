@@ -1,12 +1,6 @@
 {
   "quotes": [
     {
-      "text": "Life knows two miseries; getting what you don't want and not getting what you want.",
-      "character": "Max Payne",
-      "game": "Max Payne 2",
-      "selected_on": "2026-11-02T02:11:42.323328Z"
-    },
-    {
       "text": "The past is a gaping hole. You try to run from it, but the more you run, the deeper, more terrible it grows behind you, its edges yawning at your heels.",
       "character": "Max Payne",
       "game": "Max Payne 2",
@@ -179,6 +173,12 @@
       "character": "Mona Sax",
       "game": "Max Payne 2",
       "selected_on": "2026-12-01T02:14:49.436308Z"
+    },
+    {
+      "text": "Nothing to do but wait. Watching the dead-end street of my life. My brain felt like a migraine waiting to happen.",
+      "character": "Max Payne",
+      "game": "Max Payne 2",
+      "selected_on": "2026-12-02T02:15:07.666105Z"
     }
   ]
 }
