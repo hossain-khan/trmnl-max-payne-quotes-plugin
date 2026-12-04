@@ -1,12 +1,6 @@
 {
   "quotes": [
     {
-      "text": "Life was good. The sun setting on a sweet summer's day, the smell of freshly mowed lawns, the sounds of children playing — A house across the river, on the Jersey-side. A beautiful wife and a baby girl. The American Dream come true. But dreams have a nasty habit of going bad when you're not looking.",
-      "character": "Max Payne",
-      "game": "Max Payne",
-      "selected_on": "2026-11-04T02:10:03.736719Z"
-    },
-    {
       "text": "I tried not to think about when it was that my existence became less about the things that make up people's lives and more about the holes that losing those things leave behind.",
       "character": "Max Payne",
       "game": "Max Payne 3",
@@ -179,6 +173,12 @@
       "character": "Max Payne",
       "game": "Max Payne 3",
       "selected_on": "2026-12-03T02:16:06.486773Z"
+    },
+    {
+      "text": "Firing a gun is a binary choice. Either you pull the trigger or you don't.",
+      "character": "Max Payne",
+      "game": "Max Payne 2",
+      "selected_on": "2026-12-04T02:12:55.975977Z"
     }
   ]
 }
