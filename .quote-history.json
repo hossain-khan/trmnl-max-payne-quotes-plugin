@@ -1,12 +1,6 @@
 {
   "quotes": [
     {
-      "text": "I tried not to think about when it was that my existence became less about the things that make up people's lives and more about the holes that losing those things leave behind.",
-      "character": "Max Payne",
-      "game": "Max Payne 3",
-      "selected_on": "2026-11-05T02:10:55.047108Z"
-    },
-    {
       "text": "This is love. When someone drags you from the wreckage when you have given in, ready to just lie there and die. This is love. When someone, no matter what the cost, shows you there is hope, a choice, that you can put down your gun. This is love. Love hurts.",
       "character": "Max Payne",
       "game": "Max Payne 2",
@@ -185,6 +179,12 @@
       "character": "Max Payne",
       "game": "Max Payne 3",
       "selected_on": "2026-12-05T02:10:50.751057Z"
+    },
+    {
+      "text": "When you're walking in heaven, the bad things are easier to believe.",
+      "character": "Mona Sax",
+      "game": "Max Payne 2",
+      "selected_on": "2026-12-06T02:11:11.574465Z"
     }
   ]
 }
