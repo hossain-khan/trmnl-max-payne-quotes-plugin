@@ -1,18 +1,6 @@
 {
   "quotes": [
     {
-      "text": "Max, we got to stop meeting like this.",
-      "character": "Mona Sax",
-      "game": "Max Payne 2",
-      "selected_on": "2026-11-08T02:11:18.220808Z"
-    },
-    {
-      "text": "In the land of the blind, the one-eyed man is king.",
-      "character": "Max Payne",
-      "game": "Max Payne",
-      "selected_on": "2026-11-09T02:11:24.933108Z"
-    },
-    {
       "text": "Vladimir Lem. Dearest of all my friends. If I had known, I wouldn't have hurt you.",
       "character": "Max Payne",
       "game": "Max Payne 2",
@@ -185,6 +173,12 @@
       "character": "Mona Sax",
       "game": "Max Payne 2",
       "selected_on": "2026-12-08T02:11:05.369846Z"
+    },
+    {
+      "text": "If there's no light, it ain't a tunnel. It's a hole.",
+      "character": "Max Payne",
+      "game": "Max Payne 3",
+      "selected_on": "2026-12-09T02:11:33.738529Z"
     }
   ]
 }
