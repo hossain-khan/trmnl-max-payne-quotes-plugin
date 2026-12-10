@@ -1,12 +1,6 @@
 {
   "quotes": [
     {
-      "text": "Vladimir Lem. Dearest of all my friends. If I had known, I wouldn't have hurt you.",
-      "character": "Max Payne",
-      "game": "Max Payne 2",
-      "selected_on": "2026-11-10T02:11:06.213694Z"
-    },
-    {
       "text": "I was in a New York minute. In a New York minute, everything can change.",
       "character": "Max Payne",
       "game": "Max Payne",
@@ -179,6 +173,12 @@
       "character": "Max Payne",
       "game": "Max Payne 3",
       "selected_on": "2026-12-09T02:11:33.738529Z"
+    },
+    {
+      "text": "I had a hole in my second favorite drinking arm, and the only way out of the frozen storage was through the loading bay.",
+      "character": "Max Payne",
+      "game": "Max Payne 3",
+      "selected_on": "2026-12-10T02:14:12.746832Z"
     }
   ]
 }
