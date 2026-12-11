@@ -1,12 +1,6 @@
 {
   "quotes": [
     {
-      "text": "I was in a New York minute. In a New York minute, everything can change.",
-      "character": "Max Payne",
-      "game": "Max Payne",
-      "selected_on": "2026-11-11T02:09:44.554726Z"
-    },
-    {
       "text": "The sun went down with practiced bravado. Twilight crawled across the sky, laden with foreboding.",
       "character": "Max Payne",
       "game": "Max Payne",
@@ -179,6 +173,12 @@
       "character": "Max Payne",
       "game": "Max Payne 3",
       "selected_on": "2026-12-10T02:14:12.746832Z"
+    },
+    {
+      "text": "I tried not to think about when it was that my existence became less about the things that make up people's lives and more about the holes that losing those things leave behind.",
+      "character": "Max Payne",
+      "game": "Max Payne 3",
+      "selected_on": "2026-12-11T02:12:57.607480Z"
     }
   ]
 }
