@@ -1,12 +1,6 @@
 {
   "quotes": [
     {
-      "text": "The sun went down with practiced bravado. Twilight crawled across the sky, laden with foreboding.",
-      "character": "Max Payne",
-      "game": "Max Payne",
-      "selected_on": "2026-11-12T02:11:09.124661Z"
-    },
-    {
       "text": "Like all the bad things in my life, it started with the death of a woman. I couldn't save her.",
       "character": "Max Payne",
       "game": "Max Payne 2",
@@ -179,6 +173,12 @@
       "character": "Max Payne",
       "game": "Max Payne 3",
       "selected_on": "2026-12-11T02:12:57.607480Z"
+    },
+    {
+      "text": "I don't know about angels, but it's fear that gives men wings.",
+      "character": "Max Payne",
+      "game": "Max Payne",
+      "selected_on": "2026-12-12T02:12:33.684427Z"
     }
   ]
 }
