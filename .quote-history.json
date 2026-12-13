@@ -1,12 +1,6 @@
 {
   "quotes": [
     {
-      "text": "Like all the bad things in my life, it started with the death of a woman. I couldn't save her.",
-      "character": "Max Payne",
-      "game": "Max Payne 2",
-      "selected_on": "2026-11-13T02:09:34.027889Z"
-    },
-    {
       "text": "He had a baseball bat, and I was tied to a chair. Pissing him off was the smart thing to do.",
       "character": "Max Payne",
       "game": "Max Payne",
@@ -179,6 +173,12 @@
       "character": "Max Payne",
       "game": "Max Payne",
       "selected_on": "2026-12-12T02:12:33.684427Z"
+    },
+    {
+      "text": "So much for a lazy Sunday afternoon.",
+      "character": "Max Payne",
+      "game": "Max Payne 3",
+      "selected_on": "2026-12-13T02:13:06.708850Z"
     }
   ]
 }
