@@ -1,12 +1,6 @@
 {
   "quotes": [
     {
-      "text": "He had a baseball bat, and I was tied to a chair. Pissing him off was the smart thing to do.",
-      "character": "Max Payne",
-      "game": "Max Payne",
-      "selected_on": "2026-11-14T02:10:30.872715Z"
-    },
-    {
       "text": "He was trying to buy more sand for his hourglass. I wasn't selling any.",
       "character": "Max Payne",
       "game": "Max Payne",
@@ -179,6 +173,12 @@
       "character": "Max Payne",
       "game": "Max Payne 3",
       "selected_on": "2026-12-13T02:13:06.708850Z"
+    },
+    {
+      "text": "In the land of the blind, the one-eyed man is king.",
+      "character": "Max Payne",
+      "game": "Max Payne",
+      "selected_on": "2026-12-14T02:14:01.093390Z"
     }
   ]
 }
