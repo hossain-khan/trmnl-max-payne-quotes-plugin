@@ -5,6 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Max Payne Quotes - TRMNL Plugin</title>
     <style>
+        :root {
+            color-scheme: dark;
+        }
         body {
             font-family: 'Courier New', monospace;
             background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
@@ -16,6 +19,28 @@
         h1 {
             color: #ff4444;
             text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+            margin-top: 0;
+        }
+        .header-content {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            margin-bottom: 24px;
+        }
+        .header-icon {
+            width: 100px;
+            height: 100px;
+            flex-shrink: 0;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.5);
+        }
+        @media (max-width: 600px) {
+            body {
+                padding: 20px;
+            }
+            .header-content {
+                flex-direction: column;
+                align-items: flex-start;
+            }
         }
         .quote {
             background: rgba(0,0,0,0.3);
@@ -30,7 +55,7 @@
             margin-bottom: 10px;
         }
         .quote-meta {
-            color: #888;
+            color: #a8a8a8;
             font-size: 0.9em;
         }
         .todays-quote {
@@ -59,13 +84,21 @@
         }
         .todays-quote .quote-meta {
             text-align: center;
-            color: #aaa;
+            color: #c0c0c0;
             font-size: 1.1em;
         }
         .todays-quote .loading {
             text-align: center;
-            color: #888;
+            color: #a8a8a8;
             font-style: italic;
+        }
+        .trmnl-badge-cta {
+            text-align: center;
+            margin: 30px 0;
+        }
+        .trmnl-badge-img {
+            height: 50px;
+            width: auto;
         }
         .api-info {
             background: rgba(255,68,68,0.1);
@@ -78,6 +111,7 @@
             padding: 2px 6px;
             border-radius: 3px;
             color: #4af;
+            word-break: break-all;
         }
         a {
             color: #ff4444;
@@ -86,115 +120,136 @@
         a:hover {
             text-decoration: underline;
         }
-        .header-icon {
-            width: 100px;
-            height: 100px;
-            float: left;
-            margin: 25px 20px 20px 0;
-            box-shadow: 0 4px 8px rgba(0,0,0,0.5);
-        }
-        .header-content {
-            overflow: auto;
-        }
     </style>
 </head>
 <body>
-    <div class="header-content">
-        <img src="assets/icon/max-payne-icon-rounded.png" alt="Max Payne Icon" class="header-icon">
-        <h1>Max Payne Quotes - TRMNL Plugin</h1>
-        <p>A TRMNL plugin that displays dark, noir quotes from the Max Payne trilogy on your e-ink display.</p>
-    </div>
-
-    <div class="todays-quote">
-        <h2>🎯 Today's Quote</h2>
-        <div id="todays-quote-container">
-            <p class="loading">Loading today's quote...</p>
+    <header class="header-content">
+        <img src="assets/icon/max-payne-icon-rounded.png" alt="Max Payne Icon" class="header-icon" width="100" height="100" decoding="async">
+        <div>
+            <h1>Max Payne Quotes - TRMNL Plugin</h1>
+            <p>A TRMNL plugin that displays dark, noir quotes from the Max Payne trilogy on your e-ink display.</p>
         </div>
-    </div>
-    
-    <p style="text-align: center; margin: 30px 0;">
-        <a href="https://usetrmnl.com/recipes/224761">
-            <img src="assets/icon/trmnl-badge-show-it-on-dark.svg" alt="Show it on TRMNL" style="height: 50px;">
-        </a>
-    </p>
-    
-    <p><strong>Available as a Recipe on TRMNL!</strong> Install with just a few clicks - no setup required. <a href="https://usetrmnl.com/recipes/224761">Install Now</a></p>
-    
-    <div class="api-info">
-        <h2>📡 API Endpoints</h2>
-        <p><strong>All Quotes:</strong> <code id="all-quotes-url">Loading...</code></p>
-        <p><strong>Random Quote:</strong> <code id="random-quote-url">Loading...</code></p>
-    </div>
+    </header>
 
-    <div class="api-info">
-        <h2>Quick Start (3 Steps)</h2>
-        <ol>
-            <li><strong>Install the Recipe</strong> - Visit <a href="https://usetrmnl.com/plugins">TRMNL Plugins</a>, find "Max Payne Quotes" in the Recipes section, and click Install</li>
-            <li><strong>Add to Playlist</strong> - Go to <a href="https://usetrmnl.com/playlists">Playlists</a>, edit your playlist, add "Max Payne Quotes", and select your preferred layout</li>
-            <li><strong>Enjoy!</strong> - Your TRMNL will automatically display a new quote every 24 hours</li>
-        </ol>
-        <p><strong>Note:</strong> If you want to customize the markup, quotes, or styling, see the <a href="SETUP.md">Setup Guide</a> for developers.</p>
-    </div>
+    <main>
+        <section class="todays-quote" aria-labelledby="todays-quote-heading">
+            <h2 id="todays-quote-heading">🎯 Today's Quote</h2>
+            <div id="todays-quote-container">
+                <p class="loading">Loading today's quote...</p>
+            </div>
+        </section>
 
-    <h2>📜 Sample Quotes</h2>
-    <div id="quotes-container">
-        <p>Loading quotes...</p>
-    </div>
+        <p class="trmnl-badge-cta">
+            <a href="https://usetrmnl.com/recipes/224761">
+                <img src="assets/icon/trmnl-badge-show-it-on-dark.svg" alt="Show it on TRMNL" class="trmnl-badge-img" width="150" height="50" decoding="async">
+            </a>
+        </p>
 
-    <div class="api-info">
-        <h2>📚 Resources</h2>
-        <ul>
-            <li><a href="https://help.usetrmnl.com/en/articles/9510536-private-plugins">TRMNL Private Plugins Guide</a></li>
-            <li><a href="https://usetrmnl.com/framework">TRMNL Framework Documentation</a></li>
-            <li><a href="https://github.com/hossain-khan/trmnl-max-payne-quotes-plugin">GitHub Repository</a></li>
-        </ul>
-    </div>
+        <p><strong>Available as a Recipe on TRMNL!</strong> Install with just a few clicks - no setup required. <a href="https://usetrmnl.com/recipes/224761">Install Now</a></p>
+
+        <section class="api-info" aria-labelledby="api-endpoints-heading">
+            <h2 id="api-endpoints-heading">📡 API Endpoints</h2>
+            <p><strong>All Quotes:</strong> <code id="all-quotes-url">Loading...</code></p>
+            <p><strong>Random Quote:</strong> <code id="random-quote-url">Loading...</code></p>
+        </section>
+
+        <section class="api-info" aria-labelledby="quick-start-heading">
+            <h2 id="quick-start-heading">Quick Start (3 Steps)</h2>
+            <ol>
+                <li><strong>Install the Recipe</strong> - Visit <a href="https://usetrmnl.com/plugins">TRMNL Plugins</a>, find "Max Payne Quotes" in the Recipes section, and click Install</li>
+                <li><strong>Add to Playlist</strong> - Go to <a href="https://usetrmnl.com/playlists">Playlists</a>, edit your playlist, add "Max Payne Quotes", and select your preferred layout</li>
+                <li><strong>Enjoy!</strong> - Your TRMNL will automatically display a new quote every 24 hours</li>
+            </ol>
+            <p><strong>Note:</strong> If you want to customize the markup, quotes, or styling, see the <a href="docs/SETUP.md">Setup Guide</a> for developers.</p>
+        </section>
+
+        <section aria-labelledby="sample-quotes-heading">
+            <h2 id="sample-quotes-heading">📜 Sample Quotes</h2>
+            <div id="quotes-container">
+                <p>Loading quotes...</p>
+            </div>
+        </section>
+
+        <section class="api-info" aria-labelledby="resources-heading">
+            <h2 id="resources-heading">📚 Resources</h2>
+            <ul>
+                <li><a href="https://help.usetrmnl.com/en/articles/9510536-private-plugins">TRMNL Private Plugins Guide</a></li>
+                <li><a href="https://usetrmnl.com/framework">TRMNL Framework Documentation</a></li>
+                <li><a href="https://github.com/hossain-khan/trmnl-max-payne-quotes-plugin">GitHub Repository</a></li>
+            </ul>
+        </section>
+    </main>
 
     <script>
-        // Get the current page URL
-        const baseUrl = window.location.origin + window.location.pathname.replace('/index.html', '');
-        
-        // Update API endpoint displays
-        document.getElementById('all-quotes-url').textContent = baseUrl + 'quotes.json';
-        document.getElementById('random-quote-url').textContent = baseUrl + 'api/random-quote.json';
-        
-        // Load and display today's random quote
-        fetch(baseUrl + '/api/random-quote.json')
-            .then(response => response.json())
-            .then(data => {
-                const container = document.getElementById('todays-quote-container');
-                container.innerHTML = `
-                    <div class="quote-text">"${data.text}"</div>
-                    <div class="quote-meta">— ${data.character}, ${data.game}</div>
-                `;
-            })
-            .catch(error => {
-                console.error('Error loading today\'s quote:', error);
-                document.getElementById('todays-quote-container').innerHTML = '<p class="loading">Error loading today\'s quote.</p>';
-            });
-        
-        // Load and display quotes
-        fetch(baseUrl + '/quotes.json')
-            .then(response => response.json())
-            .then(data => {
-                const container = document.getElementById('quotes-container');
-                container.innerHTML = '';
-                
-                // Display first 5 quotes as samples
-                data.quotes.slice(0, 5).forEach(quote => {
+        const allQuotesUrl = new URL('quotes.json', window.location.href).href;
+        const randomQuoteUrl = new URL('api/random-quote.json', window.location.href).href;
+
+        document.getElementById('all-quotes-url').textContent = allQuotesUrl;
+        document.getElementById('random-quote-url').textContent = randomQuoteUrl;
+
+        function createQuoteNodes(quote) {
+            const textDiv = document.createElement('div');
+            textDiv.className = 'quote-text';
+            textDiv.textContent = `"${quote.text}"`;
+
+            const metaDiv = document.createElement('div');
+            metaDiv.className = 'quote-meta';
+            metaDiv.textContent = `— ${quote.character}, ${quote.game}`;
+
+            return [textDiv, metaDiv];
+        }
+
+        function createStatusMessage(message, className = '') {
+            const p = document.createElement('p');
+            if (className) {
+                p.className = className;
+            }
+            p.textContent = message;
+            return p;
+        }
+
+        async function fetchJson(url) {
+            const response = await fetch(url);
+            if (!response.ok) {
+                throw new Error(`HTTP ${response.status} while fetching ${url}`);
+            }
+            return response.json();
+        }
+
+        async function loadTodaysQuote() {
+            const container = document.getElementById('todays-quote-container');
+            try {
+                const data = await fetchJson(randomQuoteUrl);
+                container.replaceChildren(...createQuoteNodes(data));
+            } catch (error) {
+                console.error("Error loading today's quote:", error);
+                container.replaceChildren(
+                    createStatusMessage("Error loading today's quote.", 'loading')
+                );
+            }
+        }
+
+        async function loadSampleQuotes() {
+            const container = document.getElementById('quotes-container');
+            try {
+                const data = await fetchJson(allQuotesUrl);
+                const sampleNodes = data.quotes.slice(0, 5).map((quote) => {
                     const quoteDiv = document.createElement('div');
                     quoteDiv.className = 'quote';
-                    quoteDiv.innerHTML = `
-                        <div class="quote-text">"${quote.text}"</div>
-                        <div class="quote-meta">— ${quote.character}, ${quote.game}</div>
-                    `;
-                    container.appendChild(quoteDiv);
+                    quoteDiv.replaceChildren(...createQuoteNodes(quote));
+                    return quoteDiv;
                 });
-            })
-            .catch(error => {
+                container.replaceChildren(...sampleNodes);
+            } catch (error) {
                 console.error('Error loading quotes:', error);
-                document.getElementById('quotes-container').innerHTML = '<p>Error loading quotes.</p>';
-            });
+                container.replaceChildren(
+                    createStatusMessage('Error loading quotes.')
+                );
+            }
+        }
+
+        loadTodaysQuote();
+        loadSampleQuotes();
     </script>
 </body>
 </html>
