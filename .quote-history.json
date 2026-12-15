@@ -1,12 +1,6 @@
 {
   "quotes": [
     {
-      "text": "He was trying to buy more sand for his hourglass. I wasn't selling any.",
-      "character": "Max Payne",
-      "game": "Max Payne",
-      "selected_on": "2026-11-15T02:11:11.280337Z"
-    },
-    {
       "text": "The genius of the hole: no matter how long you spend climbing out, you can still fall back down in an instant.",
       "character": "Max Payne",
       "game": "Max Payne 2",
@@ -179,6 +173,12 @@
       "character": "Max Payne",
       "game": "Max Payne",
       "selected_on": "2026-12-14T02:14:01.093390Z"
+    },
+    {
+      "text": "The past is a puzzle, like a broken mirror. As you piece it together, you cut yourself, your image keeps shifting. And you change with it. It could destroy you, drive you mad. It could set you free.",
+      "character": "Max Payne",
+      "game": "Max Payne 2",
+      "selected_on": "2026-12-15T02:12:53.838580Z"
     }
   ]
 }
