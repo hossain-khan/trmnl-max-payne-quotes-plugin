@@ -1,12 +1,6 @@
 {
   "quotes": [
     {
-      "text": "I felt like the avenging angel. I looked like a fat bald dude with a bad temper.",
-      "character": "Max Payne",
-      "game": "Max Payne 3",
-      "selected_on": "2026-11-18T02:11:28.764635Z"
-    },
-    {
       "text": "There are things in life you cannot choose: how you feel.",
       "character": "Max Payne",
       "game": "Max Payne 2",
@@ -185,6 +179,12 @@
       "character": "Max Payne",
       "game": "Max Payne 2",
       "selected_on": "2026-12-18T02:09:43.050346Z"
+    },
+    {
+      "text": "I was in a New York minute. In a New York minute, everything can change.",
+      "character": "Max Payne",
+      "game": "Max Payne",
+      "selected_on": "2026-12-19T02:08:30.816801Z"
     }
   ]
 }
