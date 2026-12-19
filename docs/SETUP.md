@@ -91,7 +91,7 @@ git push origin main
 4. [ ] Fill in:
    - **Name**: Max Payne Quotes
    - **Strategy**: Polling
-   - **Polling URL**: `https://api.trmnl.us/max-payne/v1/quote?tz={{ trmnl.user.utc_offset }}`
+   - **Polling URL**: `https://api.trmnl.us/max-payne/v1/quote?tz={{ trmnl.user.utc_offset }}&mode=random`
    - **Polling Verb**: GET
    - **Refresh Interval**: 1440 (daily)
 5. [ ] Click **Save**
@@ -192,7 +192,7 @@ Your TRMNL should now display Max Payne quotes. The plugin will:
 - [ ] Review TRMNL framework docs: https://usetrmnl.com/framework
 
 ### Quotes not changing
-- [ ] Verify polling URL is `https://api.trmnl.us/max-payne/v1/quote?tz={{ trmnl.user.utc_offset }}`
+- [ ] Verify polling URL is `https://api.trmnl.us/max-payne/v1/quote?tz={{ trmnl.user.utc_offset }}&mode=random`
 - [ ] Test the gateway endpoint directly (`curl https://api.trmnl.us/max-payne/v1/quote`)
 - [ ] Force refresh on TRMNL (or add `&mode=random` if you want a new quote on every poll)
 

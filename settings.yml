@@ -4,7 +4,7 @@ no_screen_padding: 'no'
 dark_mode: 'no'
 static_data: ''
 polling_verb: get
-polling_url: https://api.trmnl.us/max-payne/v1/quote?tz={{ trmnl.user.utc_offset }}
+polling_url: https://api.trmnl.us/max-payne/v1/quote?tz={{ trmnl.user.utc_offset }}&mode=random
 polling_headers: ''
 polling_body: ''
 custom_fields:
