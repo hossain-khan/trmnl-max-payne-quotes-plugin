@@ -32,10 +32,10 @@ The plugin displays quotes in the following format:
 
 ### Quote Rotation
 
-The plugin automatically fetches a new random quote every 24 hours via:
-`https://hossain-khan.github.io/trmnl-max-payne-quotes-plugin/api/random-quote.json`
+The plugin automatically fetches a new deterministic daily quote every 24 hours via the TRMNL Proxy Gateway:
+`https://api.trmnl.us/max-payne/v1/quote?tz={{ trmnl.user.utc_offset }}`
 
-A GitHub Actions workflow updates this endpoint daily at 2am UTC.
+The gateway serves quotes from this repository's `quotes.json` with zero repeats per full cycle (optional query parameters: `game`, `character`, `mode=random`).
 
 ## 📁 Project Structure
 
@@ -43,10 +43,11 @@ A GitHub Actions workflow updates this endpoint daily at 2am UTC.
 trmnl-max-payne-quotes-plugin/
 ├── .github/
 │   └── workflows/
-│       ├── static.yml              # GitHub Actions for Pages deployment
-│       └── update-random-quote.yml # Daily random quote updates
+│       ├── static.yml                # GitHub Actions for Pages deployment
+│       ├── update-random-quote.yml   # Legacy daily quote updates (backwards compatibility)
+│       └── validate-quotes-json.yml  # Quote database validation
 ├── api/
-│   └── random-quote.json       # Single quote endpoint (for TRMNL polling)
+│   └── random-quote.json       # Legacy static endpoint (newer installs use api.trmnl.us)
 ├── assets/
 │   ├── poster/                 # Game poster images
 │   └── raw/                    # Raw/source assets
@@ -66,8 +67,9 @@ trmnl-max-payne-quotes-plugin/
 
 Once deployed to GitHub Pages:
 
-- **All Quotes**: `https://hossain-khan.github.io/trmnl-max-payne-quotes-plugin/quotes.json`
-- **Random Quote**: `https://hossain-khan.github.io/trmnl-max-payne-quotes-plugin/api/random-quote.json`
+- **Daily Quote (Gateway)**: `https://api.trmnl.us/max-payne/v1/quote?tz={{ trmnl.user.utc_offset }}`
+- **Catalog (Gateway)**: `https://api.trmnl.us/max-payne/v1/catalog`
+- **All Quotes (Source JSON)**: `https://hossain-khan.github.io/trmnl-max-payne-quotes-plugin/quotes.json`
 
 ## �🎯 How to Contribute
 
@@ -90,7 +92,7 @@ The most valuable contribution is adding more authentic quotes from the games!
 > **Note:** No `image` field is needed — game poster artwork is embedded directly in `templates/shared.liquid`.
 
 4. **Verify accuracy** - Ensure quotes are accurate to the games
-5. **Test** - Run `python3 generate_random_quote.py` to verify JSON validity
+5. **Test** - Run `python3 -m json.tool quotes.json >/dev/null` and `python3 -m unittest test_quote_history.py`
 6. **Submit PR** with a clear description
 
 ### Improving Layouts
@@ -162,7 +164,7 @@ Use clear, descriptive commit messages:
 4. **Test thoroughly**:
    - Validate JSON syntax
    - Test liquid templates in TRMNL
-   - Run generate_random_quote.py
+   - Validate JSON syntax (`python3 -m json.tool quotes.json >/dev/null`)
 5. **Update documentation** if needed (README, SETUP, etc.)
 6. **Submit PR** with:
    - Clear title

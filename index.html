@@ -149,8 +149,9 @@
 
         <section class="api-info" aria-labelledby="api-endpoints-heading">
             <h2 id="api-endpoints-heading">📡 API Endpoints</h2>
-            <p><strong>All Quotes:</strong> <code id="all-quotes-url">Loading...</code></p>
-            <p><strong>Random Quote:</strong> <code id="random-quote-url">Loading...</code></p>
+            <p><strong>Daily Quote (Gateway):</strong> <code>https://api.trmnl.us/max-payne/v1/quote?tz={{ trmnl.user.utc_offset }}</code></p>
+            <p><strong>Catalog (Gateway):</strong> <code>https://api.trmnl.us/max-payne/v1/catalog</code></p>
+            <p><strong>All Quotes (Source JSON):</strong> <code id="all-quotes-url">Loading...</code></p>
         </section>
 
         <section class="api-info" aria-labelledby="quick-start-heading">
@@ -182,10 +183,8 @@
 
     <script>
         const allQuotesUrl = new URL('quotes.json', window.location.href).href;
-        const randomQuoteUrl = new URL('api/random-quote.json', window.location.href).href;
 
         document.getElementById('all-quotes-url').textContent = allQuotesUrl;
-        document.getElementById('random-quote-url').textContent = randomQuoteUrl;
 
         function createQuoteNodes(quote) {
             const textDiv = document.createElement('div');

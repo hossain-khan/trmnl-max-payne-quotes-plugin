@@ -91,7 +91,7 @@ git push origin main
 4. [ ] Fill in:
    - **Name**: Max Payne Quotes
    - **Strategy**: Polling
-   - **Polling URL**: `https://your-username.github.io/trmnl-max-payne-quotes-plugin/api/random-quote.json`
+   - **Polling URL**: `https://api.trmnl.us/max-payne/v1/quote?tz={{ trmnl.user.utc_offset }}`
    - **Polling Verb**: GET
    - **Refresh Interval**: 1440 (daily)
 5. [ ] Click **Save**
@@ -109,7 +109,7 @@ If you plan to publish this as a TRMNL Recipe, add the `author_bio` field:
     Max Payne Quotes brings the iconic noir dialogue from the legendary Max Payne trilogy directly to your TRMNL device.
     <br><br>
     <strong>Features:</strong><br>
-    🎮 50 authentic quotes from Max Payne, Max Payne 2, and Max Payne 3<br>
+    🎮 59 authentic quotes from Max Payne, Max Payne 2, and Max Payne 3<br>
     🗨️ Noir-style typography with Courier New monospace font<br>
     📱 Optimized layouts for all TRMNL view sizes<br>
     🎨 Game-specific poster artwork for visual atmosphere<br>
@@ -122,7 +122,7 @@ If you plan to publish this as a TRMNL Recipe, add the `author_bio` field:
     <br><br>
     All quotes are verified authentic from Wikiquote and capture the philosophical, dark, and action-packed moments that made Max Payne an iconic character in gaming.
     <br><br>
-    <strong>Quote Database:</strong> 50 quotes verified from Wikiquote (45 Max Payne across trilogy, 5 Mona Sax)
+    <strong>Quote Database:</strong> 59 quotes verified from Wikiquote (54 Max Payne across trilogy, 5 Mona Sax)
   github_url: https://github.com/hossain-khan/trmnl-max-payne-quotes-plugin
   learn_more_url: https://hossain-khan.github.io/trmnl-max-payne-quotes-plugin/
   email_address: trmnl@hossain.dev
@@ -166,9 +166,9 @@ If you plan to publish this as a TRMNL Recipe, add the `author_bio` field:
 
 Your TRMNL should now display Max Payne quotes. The plugin will:
 - Fetch a new quote every 24 hours (or your configured interval)
-- Automatically update with GitHub Actions daily at 2am UTC
+- Serve timezone-aware daily quotes via the TRMNL Proxy Gateway (`api.trmnl.us`)
 - Display quotes in noir-style Courier New typography
-- Rotate through all 50 quotes randomly
+- Rotate through all 59 quotes with zero repeats per cycle (or append `&mode=random` for random selection)
 - Show character attribution (Max Payne or Mona Sax)
 
 ## 🐛 Troubleshooting
@@ -177,7 +177,7 @@ Your TRMNL should now display Max Payne quotes. The plugin will:
 - [ ] Verify GitHub Pages is deployed and accessible
 - [ ] Check the polling URL is correct
 - [ ] Click "Force Refresh" in TRMNL plugin settings
-- [ ] Verify JSON syntax in `api/random-quote.json`
+- [ ] Verify JSON syntax in `quotes.json` (`python3 -m json.tool quotes.json >/dev/null`)
 
 ### Images not displaying
 - [ ] Ensure images are committed to repository
@@ -192,10 +192,9 @@ Your TRMNL should now display Max Payne quotes. The plugin will:
 - [ ] Review TRMNL framework docs: https://usetrmnl.com/framework
 
 ### Quotes not changing
-- [ ] Run `python3 generate_random_quote.py` locally
-- [ ] Commit and push the updated `api/random-quote.json`
-- [ ] Wait for GitHub Pages to redeploy (~2 minutes)
-- [ ] Force refresh on TRMNL
+- [ ] Verify polling URL is `https://api.trmnl.us/max-payne/v1/quote?tz={{ trmnl.user.utc_offset }}`
+- [ ] Test the gateway endpoint directly (`curl https://api.trmnl.us/max-payne/v1/quote`)
+- [ ] Force refresh on TRMNL (or add `&mode=random` if you want a new quote on every poll)
 
 ## 📚 Next Steps
 

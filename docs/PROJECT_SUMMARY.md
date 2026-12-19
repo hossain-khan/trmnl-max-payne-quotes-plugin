@@ -18,9 +18,9 @@ trmnl-max-payne-quotes-plugin/
 │   │   └── shared.liquid         # Shared variables (posters, icons)
 │
 ├── 📊 Data Files
-│   ├── quotes.json               # All 39 Max Payne quotes
+│   ├── quotes.json               # All 59 Max Payne quotes (canonical source)
 │   └── api/
-│       └── random-quote.json     # Single random quote endpoint
+│       └── random-quote.json     # Legacy static snapshot (superseded by api.trmnl.us)
 │
 ├── 🌐 Web Files
 │   └── index.html                # GitHub Pages landing page
@@ -32,9 +32,10 @@ trmnl-max-payne-quotes-plugin/
 │
 ├── 🛠️ Automation
 │   ├── .github/workflows/
-│   │   ├── static.yml             # Auto-deploy to GitHub Pages
-│   │   └── update-random-quote.yml # Daily random quote updates
-│   ├── generate_random_quote.py  # Generate random quotes
+│   │   ├── static.yml                # Auto-deploy to GitHub Pages
+│   │   ├── update-random-quote.yml   # Legacy daily quote updates (backwards compatibility)
+│   │   └── validate-quotes-json.yml  # Validate quotes.json on PRs/pushes
+│   ├── generate_random_quote.py  # Legacy random quote generator
 │   └── setup.sh                  # Quick setup script
 │
 └── 📚 Documentation
@@ -91,7 +92,7 @@ Wait 2-5 minutes, then visit:
 3. Settings:
    - **Name**: Max Payne Quotes
    - **Strategy**: Polling
-   - **URL**: `https://YOUR_USERNAME.github.io/trmnl-max-payne-quotes-plugin/api/random-quote.json`
+   - **URL**: `https://api.trmnl.us/max-payne/v1/quote?tz={{ trmnl.user.utc_offset }}`
    - **Interval**: 1440 (daily)
 4. Edit Markup → Copy each `.liquid` file to corresponding tab
 5. Force Refresh to test
@@ -101,7 +102,7 @@ Wait 2-5 minutes, then visit:
 ### 🎯 What It Does
 
 - ✅ Displays random Max Payne quotes on TRMNL e-ink display
-- ✅ 50 authentic quotes from all 3 games
+- ✅ 59 authentic quotes from all 3 games
 - ✅ 4 different layout sizes (full, half-h, half-v, quadrant)
 - ✅ Noir-style typography with Courier New monospace
 - ✅ Auto-refreshes daily (configurable)
@@ -207,10 +208,10 @@ Prompts for GitHub username and email, updates all files automatically.
 
 ## 📊 Sample Quotes Included
 
-✅ 50 authentic quotes from:
-- **Max Payne** (2001) - 14 quotes
-- **Max Payne 2: The Fall of Max Payne** (2003) - 24 quotes
-- **Max Payne 3** (2012) - 12 quotes
+✅ 59 authentic quotes from:
+- **Max Payne** (2001) - 20 quotes
+- **Max Payne 2: The Fall of Max Payne** (2003) - 26 quotes
+- **Max Payne 3** (2012) - 13 quotes
 
 Including classics like:
 - "They were all dead..."
@@ -223,8 +224,9 @@ Once deployed:
 
 | Endpoint | Purpose |
 |----------|---------|
-| `/quotes.json` | All quotes array |
-| `/api/random-quote.json` | Single random quote |
+| `https://api.trmnl.us/max-payne/v1/quote?tz={{ trmnl.user.utc_offset }}` | Daily deterministic quote (supports `game`, `character`, `mode=random`) |
+| `https://api.trmnl.us/max-payne/v1/catalog` | Quote counts by game and character |
+| `/quotes.json` | Canonical source quotes array |
 | `/index.html` | Documentation page |
 
 ## 📚 Resources
@@ -248,10 +250,10 @@ Once deployed:
    - Update URLs in all files
    - Commit and push changes
 
-3. **Quotes not random**
-   - Run `python3 generate_random_quote.py`
-   - Commit updated `api/random-quote.json`
-   - Wait for GitHub Pages to update
+3. **Quotes not updating**
+   - Verify polling URL points to `https://api.trmnl.us/max-payne/v1/quote?tz={{ trmnl.user.utc_offset }}`
+   - Test with `curl https://api.trmnl.us/max-payne/v1/quote`
+   - Use `&mode=random` if you want a new quote on every poll instead of daily rotation
 
 See [SETUP.md](SETUP.md#-troubleshooting) for more help.
 
