@@ -6,7 +6,7 @@ This plugin now uses the unified **TRMNL Proxy Gateway** (`trmnl-proxy-gateway`)
 
 - **Daily / Random Quote:**
   ```text
-  https://api.trmnl.us/max-payne/v1/quote?tz={{ trmnl.user.utc_offset }}
+  https://api.trmnl.us/max-payne/v1/quote?tz={{ trmnl.user.utc_offset }}&mode=random
   ```
   - Default mode is deterministic `daily` (zero repeats per full cycle, cached 24h, timezone-aware via `tz`).
   - Optional query parameters:

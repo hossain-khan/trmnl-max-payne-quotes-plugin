@@ -33,7 +33,7 @@ The plugin displays quotes in the following format:
 ### Quote Rotation
 
 The plugin automatically fetches a new deterministic daily quote every 24 hours via the TRMNL Proxy Gateway:
-`https://api.trmnl.us/max-payne/v1/quote?tz={{ trmnl.user.utc_offset }}`
+`https://api.trmnl.us/max-payne/v1/quote?tz={{ trmnl.user.utc_offset }}&mode=random`
 
 The gateway serves quotes from this repository's `quotes.json` with zero repeats per full cycle (optional query parameters: `game`, `character`, `mode=random`).
 
@@ -67,7 +67,7 @@ trmnl-max-payne-quotes-plugin/
 
 Once deployed to GitHub Pages:
 
-- **Daily Quote (Gateway)**: `https://api.trmnl.us/max-payne/v1/quote?tz={{ trmnl.user.utc_offset }}`
+- **Daily Quote (Gateway)**: `https://api.trmnl.us/max-payne/v1/quote?tz={{ trmnl.user.utc_offset }}&mode=random`
 - **Catalog (Gateway)**: `https://api.trmnl.us/max-payne/v1/catalog`
 - **All Quotes (Source JSON)**: `https://hossain-khan.github.io/trmnl-max-payne-quotes-plugin/quotes.json`
 

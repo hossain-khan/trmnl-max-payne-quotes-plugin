@@ -92,7 +92,7 @@ Wait 2-5 minutes, then visit:
 3. Settings:
    - **Name**: Max Payne Quotes
    - **Strategy**: Polling
-   - **URL**: `https://api.trmnl.us/max-payne/v1/quote?tz={{ trmnl.user.utc_offset }}`
+   - **URL**: `https://api.trmnl.us/max-payne/v1/quote?tz={{ trmnl.user.utc_offset }}&mode=random`
    - **Interval**: 1440 (daily)
 4. Edit Markup → Copy each `.liquid` file to corresponding tab
 5. Force Refresh to test
@@ -224,7 +224,7 @@ Once deployed:
 
 | Endpoint | Purpose |
 |----------|---------|
-| `https://api.trmnl.us/max-payne/v1/quote?tz={{ trmnl.user.utc_offset }}` | Daily deterministic quote (supports `game`, `character`, `mode=random`) |
+| `https://api.trmnl.us/max-payne/v1/quote?tz={{ trmnl.user.utc_offset }}&mode=random` | Daily deterministic quote (supports `game`, `character`, `mode=random`) |
 | `https://api.trmnl.us/max-payne/v1/catalog` | Quote counts by game and character |
 | `/quotes.json` | Canonical source quotes array |
 | `/index.html` | Documentation page |
@@ -251,7 +251,7 @@ Once deployed:
    - Commit and push changes
 
 3. **Quotes not updating**
-   - Verify polling URL points to `https://api.trmnl.us/max-payne/v1/quote?tz={{ trmnl.user.utc_offset }}`
+   - Verify polling URL points to `https://api.trmnl.us/max-payne/v1/quote?tz={{ trmnl.user.utc_offset }}&mode=random`
    - Test with `curl https://api.trmnl.us/max-payne/v1/quote`
    - Use `&mode=random` if you want a new quote on every poll instead of daily rotation
 

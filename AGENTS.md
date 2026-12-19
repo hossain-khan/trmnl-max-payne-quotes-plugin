@@ -3,7 +3,7 @@
 ## Project Structure & Module Organization
 
 - `templates/` contains the TRMNL Liquid layouts: full, half-horizontal, half-vertical, and quadrant. Shared poster data and icons live in `shared.liquid` and `shared-icons.liquid`.
-- `quotes.json` is the canonical quote database (59 quotes), synced to `trmnl-proxy-gateway` and served via `https://api.trmnl.us/max-payne/v1/quote?tz={{ trmnl.user.utc_offset }}`.
+- `quotes.json` is the canonical quote database (59 quotes), synced to `trmnl-proxy-gateway` and served via `https://api.trmnl.us/max-payne/v1/quote?tz={{ trmnl.user.utc_offset }}&mode=random`.
 - `api/random-quote.json`, `.quote-history.json`, `generate_random_quote.py`, and `test_quote_history.py` are legacy static-endpoint files retained for backwards compatibility.
 - `assets/` stores demo images, icons, posters, and raw source artwork. Keep generated/optimized assets separate from `assets/raw/`.
 - `settings.yml` defines plugin metadata and polling configuration. `index.html` is the GitHub Pages landing page.

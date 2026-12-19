@@ -1,5 +1,5 @@
 # NOTE: Newer installations of this plugin have migrated to the TRMNL Proxy Gateway API:
-# https://api.trmnl.us/max-payne/v1/quote?tz={{ trmnl.user.utc_offset }}
+# https://api.trmnl.us/max-payne/v1/quote?tz={{ trmnl.user.utc_offset }}&mode=random
 # This workflow is kept running for backwards compatibility with legacy static-endpoint
 # installations polling api/random-quote.json.
 name: Update Random Quote
