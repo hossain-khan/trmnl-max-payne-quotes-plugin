@@ -35,9 +35,9 @@ Dark, noir quotes from the Max Payne trilogy on your TRMNL e-ink display.
 
 ## Features
 
-- 50 authentic quotes from the trilogy
+- 59 authentic quotes from the trilogy
 - Multiple layout options
-- Daily automatic updates
+- Daily timezone-aware updates via [TRMNL Proxy Gateway](https://api.trmnl.us/max-payne/v1/quote)
 - E-ink optimized
 
 ---
