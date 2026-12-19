@@ -33,6 +33,7 @@ trmnl-max-payne-quotes-plugin/
 ├── 🛠️ Automation
 │   ├── .github/workflows/
 │   │   ├── static.yml                # Auto-deploy to GitHub Pages
+│   │   ├── update-random-quote.yml   # Legacy daily quote updates (backwards compatibility)
 │   │   └── validate-quotes-json.yml  # Validate quotes.json on PRs/pushes
 │   ├── generate_random_quote.py  # Legacy random quote generator
 │   └── setup.sh                  # Quick setup script

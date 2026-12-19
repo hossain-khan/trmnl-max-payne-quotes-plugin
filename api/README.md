@@ -39,7 +39,7 @@ All quotes come from [`quotes.json`](../quotes.json) in the repository root:
 
 ## Legacy Static Endpoint (`random-quote.json`)
 
-[`random-quote.json`](./random-quote.json) is kept as a frozen snapshot for legacy forks and older plugin configurations. The daily GitHub Actions cron (`update-random-quote.yml`) has been retired in favor of the gateway API.
+[`random-quote.json`](./random-quote.json) is kept updated daily by [`update-random-quote.yml`](../.github/workflows/update-random-quote.yml) for backwards compatibility with legacy forks and older plugin configurations. Newer installations use the gateway API above.
 
 If you still need to generate a local snapshot manually, [`generate_random_quote.py`](../generate_random_quote.py) remains available:
 

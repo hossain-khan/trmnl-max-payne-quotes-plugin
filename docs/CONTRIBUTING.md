@@ -44,9 +44,10 @@ trmnl-max-payne-quotes-plugin/
 ├── .github/
 │   └── workflows/
 │       ├── static.yml                # GitHub Actions for Pages deployment
+│       ├── update-random-quote.yml   # Legacy daily quote updates (backwards compatibility)
 │       └── validate-quotes-json.yml  # Quote database validation
 ├── api/
-│   └── random-quote.json       # Legacy snapshot (superseded by api.trmnl.us)
+│   └── random-quote.json       # Legacy static endpoint (newer installs use api.trmnl.us)
 ├── assets/
 │   ├── poster/                 # Game poster images
 │   └── raw/                    # Raw/source assets

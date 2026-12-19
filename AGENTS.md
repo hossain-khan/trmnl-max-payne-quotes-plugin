@@ -7,7 +7,7 @@
 - `api/random-quote.json`, `.quote-history.json`, `generate_random_quote.py`, and `test_quote_history.py` are legacy static-endpoint files retained for backwards compatibility.
 - `assets/` stores demo images, icons, posters, and raw source artwork. Keep generated/optimized assets separate from `assets/raw/`.
 - `settings.yml` defines plugin metadata and polling configuration. `index.html` is the GitHub Pages landing page.
-- `.github/workflows/` validates quote data (`validate-quotes-json.yml`) and deploys the static site (`static.yml`). Supporting documentation is under `docs/`.
+- `.github/workflows/` validates quote data (`validate-quotes-json.yml`), deploys the static site (`static.yml`), and keeps the legacy daily quote refresh (`update-random-quote.yml`) running for backwards compatibility. Supporting documentation is under `docs/`.
 
 ## Build, Test, and Development Commands
 
