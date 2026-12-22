@@ -1,12 +1,6 @@
 {
   "quotes": [
     {
-      "text": "One thing left to do. I was compelled to give Vlad his gun back. One bullet at a time.",
-      "character": "Max Payne",
-      "game": "Max Payne 2",
-      "selected_on": "2026-11-21T02:10:34.101978Z"
-    },
-    {
       "text": "None of us was a saint.",
       "character": "Max Payne",
       "game": "Max Payne",
@@ -185,6 +179,12 @@
       "character": "Max Payne",
       "game": "Max Payne 2",
       "selected_on": "2026-12-21T02:10:07.284300Z"
+    },
+    {
+      "text": "A fugitive undercover cop framed for murder, following a trail of blood. These people were here for the reason I'd stayed alive. One way or another, this was going to end.",
+      "character": "Max Payne",
+      "game": "Max Payne",
+      "selected_on": "2026-12-22T02:09:58.068339Z"
     }
   ]
 }
