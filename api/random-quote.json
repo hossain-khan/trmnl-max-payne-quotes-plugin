@@ -1,6 +1,10 @@
 {
-  "text": "A fugitive undercover cop framed for murder, following a trail of blood. These people were here for the reason I'd stayed alive. One way or another, this was going to end.",
+  "text": "Death is inevitable. Our fear of it makes us play safe, blocks out emotion. It's a losing game. Without passion you are already dead.",
   "character": "Max Payne",
-  "game": "Max Payne",
-  "updated_on": "2026-12-22T02:09:58.068339Z"
+  "game": "Max Payne 2",
+  "meta": {
+    "deprecated": true,
+    "message": "This static endpoint is deprecated and is no longer updated. Please migrate to the TRMNL Proxy Gateway API.",
+    "migrate_to": "https://api.trmnl.us/max-payne/v1/quote?tz={{ trmnl.user.utc_offset }}&mode=random"
+  }
 }

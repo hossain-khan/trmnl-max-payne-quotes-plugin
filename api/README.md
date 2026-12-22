@@ -37,17 +37,6 @@ All quotes come from [`quotes.json`](../quotes.json) in the repository root:
 
 `trmnl-proxy-gateway` syncs `quotes.json` from this repository (`npm run sync-data`).
 
-## Legacy Static Endpoint (`random-quote.json`)
-
-[`random-quote.json`](./random-quote.json) is kept updated daily by [`update-random-quote.yml`](../.github/workflows/update-random-quote.yml) for backwards compatibility with legacy forks and older plugin configurations. Newer installations use the gateway API above.
-
-If you still need to generate a local snapshot manually, [`generate_random_quote.py`](../generate_random_quote.py) remains available:
-
-```bash
-python3 generate_random_quote.py
-python3 generate_random_quote.py --list
-```
-
 ---
 
 **Related Documentation:**

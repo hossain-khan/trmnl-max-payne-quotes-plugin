@@ -182,6 +182,7 @@
     </main>
 
     <script>
+        const randomQuoteUrl = 'https://api.trmnl.us/max-payne/v1/quote?mode=random';
         const allQuotesUrl = new URL('quotes.json', window.location.href).href;
 
         document.getElementById('all-quotes-url').textContent = allQuotesUrl;

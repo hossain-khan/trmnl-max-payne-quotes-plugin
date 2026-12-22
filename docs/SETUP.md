@@ -39,19 +39,14 @@ find . -type f \( -name "*.yml" -o -name "*.html" \) -exec sed -i '' 's/YOUR_GIT
 # Or manually with your editor's find & replace feature
 ```
 
-> **Note:** Template files (`templates/*.liquid`) and data files (`quotes.json`, `api/random-quote.json`) no longer require username updates — poster images are embedded directly in `templates/shared.liquid`.
+> **Note:** Template files (`templates/*.liquid`) and data files (`quotes.json`) no longer require username updates — poster images are embedded directly in `templates/shared.liquid`.
 
-### 3. Generate Random Quote
+### 3. Validate Quotes JSON
 
-Run the Python script to generate a random quote for testing:
+Verify `quotes.json` is valid JSON:
 
 ```bash
-python3 generate_random_quote.py
-```
-
-Or list all quotes:
-```bash
-python3 generate_random_quote.py --list
+python3 -m json.tool quotes.json >/dev/null
 ```
 
 ### 4. Add Images (Optional but Recommended)
