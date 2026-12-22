@@ -44,10 +44,7 @@ trmnl-max-payne-quotes-plugin/
 ├── .github/
 │   └── workflows/
 │       ├── static.yml                # GitHub Actions for Pages deployment
-│       ├── update-random-quote.yml   # Legacy daily quote updates (backwards compatibility)
 │       └── validate-quotes-json.yml  # Quote database validation
-├── api/
-│   └── random-quote.json       # Legacy static endpoint (newer installs use api.trmnl.us)
 ├── assets/
 │   ├── poster/                 # Game poster images
 │   └── raw/                    # Raw/source assets
@@ -92,7 +89,7 @@ The most valuable contribution is adding more authentic quotes from the games!
 > **Note:** No `image` field is needed — game poster artwork is embedded directly in `templates/shared.liquid`.
 
 4. **Verify accuracy** - Ensure quotes are accurate to the games
-5. **Test** - Run `python3 -m json.tool quotes.json >/dev/null` and `python3 -m unittest test_quote_history.py`
+5. **Test** - Run `python3 -m json.tool quotes.json >/dev/null`
 6. **Submit PR** with a clear description
 
 ### Improving Layouts

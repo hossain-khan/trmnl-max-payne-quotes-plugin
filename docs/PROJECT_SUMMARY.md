@@ -18,9 +18,7 @@ trmnl-max-payne-quotes-plugin/
 │   │   └── shared.liquid         # Shared variables (posters, icons)
 │
 ├── 📊 Data Files
-│   ├── quotes.json               # All 59 Max Payne quotes (canonical source)
-│   └── api/
-│       └── random-quote.json     # Legacy static snapshot (superseded by api.trmnl.us)
+│   └── quotes.json               # All 59 Max Payne quotes (canonical source)
 │
 ├── 🌐 Web Files
 │   └── index.html                # GitHub Pages landing page
@@ -33,9 +31,7 @@ trmnl-max-payne-quotes-plugin/
 ├── 🛠️ Automation
 │   ├── .github/workflows/
 │   │   ├── static.yml                # Auto-deploy to GitHub Pages
-│   │   ├── update-random-quote.yml   # Legacy daily quote updates (backwards compatibility)
 │   │   └── validate-quotes-json.yml  # Validate quotes.json on PRs/pushes
-│   ├── generate_random_quote.py  # Legacy random quote generator
 │   └── setup.sh                  # Quick setup script
 │
 └── 📚 Documentation
@@ -57,14 +53,10 @@ Or manually replace in all files:
 - `YOUR_GITHUB_USERNAME` → your GitHub username
 - `YOUR_EMAIL@example.com` → your email
 
-### 2. Test Locally
+### 2. Validate Locally
 
 ```bash
-# Generate a random quote
-python3 generate_random_quote.py
-
-# View all quotes
-python3 generate_random_quote.py --list
+python3 -m json.tool quotes.json >/dev/null
 ```
 
 ### 3. Deploy to GitHub
@@ -186,17 +178,6 @@ Edit any `.liquid` file:
 | [assets/README.md](../assets/README.md) | Image guidelines & optimization tips |
 
 ## 🛠️ Tools Included
-
-### generate_random_quote.py
-
-Generate random quotes for API endpoint:
-```bash
-# Generate random quote
-python3 generate_random_quote.py
-
-# List all quotes
-python3 generate_random_quote.py --list
-```
 
 ### setup.sh
 

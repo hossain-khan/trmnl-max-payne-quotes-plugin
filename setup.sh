@@ -65,7 +65,6 @@ replace_in_file "templates/half_horizontal.liquid" "YOUR_GITHUB_USERNAME" "$GITH
 replace_in_file "templates/half_vertical.liquid" "YOUR_GITHUB_USERNAME" "$GITHUB_USERNAME"
 replace_in_file "templates/quadrant.liquid" "YOUR_GITHUB_USERNAME" "$GITHUB_USERNAME"
 replace_in_file "quotes.json" "YOUR_GITHUB_USERNAME" "$GITHUB_USERNAME"
-replace_in_file "api/random-quote.json" "YOUR_GITHUB_USERNAME" "$GITHUB_USERNAME"
 replace_in_file "index.html" "YOUR_GITHUB_USERNAME" "$GITHUB_USERNAME"
 
 echo ""
